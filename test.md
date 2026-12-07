@@ -16,3 +16,28 @@
 - [ ] 完成履歷
 
 
+| 技能 | 程度 |
+| --- | --- |
+| Excel | 熟悉 |
+| Python | 入門 |
+
+
+| 技能 | 程度 | AAA | BBB |
+| --- | --- | --- | --- |
+| Excel | 熟悉 | CCC | DDD |
+| Python | 入門 | EEE | FFF |
+| Python | 入門 | EEE | FFF |
+| Python | 入門 | EEE | FFF |
+| Python | 入門 | EEE | FFF |
+
+
+
+```python
+print("Hello!")
+```
+
+
+[淡江大學](https://www.tku.edu.tw)
+[我的作品](projects/demo.md)
+
+
